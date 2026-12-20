@@ -22,9 +22,10 @@ La estancia media fue de 6,40 días, la mortalidad hospitalaria del 7,00 % y la 
 
 ## Archivos y reproducción
 
-- [Dataset original](data/raw/HDHI%20Admission%20data.csv) y [dataset procesado](data/processed/internaciones_limpio.csv).
-- [Notebook de Python](notebooks/analisis_internaciones.ipynb): abrir en Colab, cargar el CSV original con su nombre indicado y ejecutar las celdas en orden.
-- [Dashboard Power BI](dashboard/analisis_internaciones.pbix): abrir en Power BI Desktop.
+- [Dataset original](data/database%20original/HDHI%20Admission%20data.csv)
+- [Dataset procesado](data/datos%20procesados/internaciones_limpio.csv)
+- [Notebook de Python](notebooks/analisis_internaciones.ipynb)
+- [Dashboard de Power BI](dashboard/analisis_internaciones.pbix)
 
 ## Referencias
 
